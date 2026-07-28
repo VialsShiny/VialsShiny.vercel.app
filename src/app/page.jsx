@@ -90,7 +90,7 @@ export default function Home() {
 
                                 <div className="relative bg-gradient-button p-1 rounded-full transition-transform duration-300 group-hover:scale-105">
                                     <img
-                                        src="/me.png"
+                                        src="/me.webp"
                                         alt="Thibault Vialatou"
                                         className="size-42 md:size-48 xl:size-64 rounded-full"
                                     />

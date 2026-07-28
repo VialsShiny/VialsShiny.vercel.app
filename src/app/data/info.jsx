@@ -3,38 +3,46 @@ import { GrMysql } from 'react-icons/gr';
 import {
     SiJavascript,
     SiLaravel,
+    SiSymfony,
     SiNextdotjs,
-    SiTailwindcss,
+    SiExpress,
+    SiNodedotjs,
+    SiMongodb,
+    SiNginx,
 } from 'react-icons/si';
 
 export const portfolioData = {
     prenom: 'Thibault',
     nom: 'Vialatou',
     pseudo: 'VialsShiny',
-    age: 17,
+    age: 18,
     titre: 'Développeur Full Stack',
     localisation: 'Paris, France',
     email: 'vialscorp@hotmail.com',
     github: 'github.com/VialsShiny',
     linkedin: 'linkedin.com/in/thibault-vialatou-44baa8307',
-    bio: "Passionnée par le développement web et la création d'expériences utilisateur exceptionnelles. Spécialisée en React et Laravel.",
+    bio: "Passionnée par le développement web et la création d'expériences utilisateur exceptionnelles. Diplômée d'un bac + 2 et à la recherche d'une alternance, je me spécialise en React et Symfony.",
     competences: [
-        {nom: 'React', icon: <FaReact />},
-        {nom: 'Javascript', icon: <SiJavascript />},
-        {nom: 'Laravel', icon: <SiLaravel />},
-        {nom: 'Tailwind CSS', icon: <SiTailwindcss />},
-        {nom: 'Next.js', icon: <SiNextdotjs />},
-        {nom: 'MySql', icon: <GrMysql />},
-        {nom: 'Docker', icon: <FaDocker />},
-        {nom: 'Git', icon: <FaGitAlt />},
+        { nom: 'React', icon: <FaReact /> },
+        { nom: 'Javascript', icon: <SiJavascript /> },
+        { nom: 'Laravel', icon: <SiLaravel /> },
+        { nom: 'Symfony', icon: <SiSymfony /> },
+        { nom: 'Next.js', icon: <SiNextdotjs /> },
+        { nom: 'MySql', icon: <GrMysql /> },
+        { nom: 'Docker', icon: <FaDocker /> },
+        { nom: 'Git', icon: <FaGitAlt /> },
+        { nom: 'Express.js', icon: <SiExpress /> },
+        { nom: 'Node.js', icon: <SiNodedotjs /> },
+        { nom: 'MongoDB', icon: <SiMongodb /> },
+        { nom: 'Nginx', icon: <SiNginx /> },
     ],
     projets: [
         {
-            titre: 'Mini Social',
+            titre: 'MovImpact',
             description:
-                'Mini réseau social interactif offrant un flux de contenus en temps réel pour découvrir de nouveaux posts et interagir facilement avec la communauté.',
-            link: 'https://mini-social-phi.vercel.app',
-            tags: ['react', 'express', 'javascript'],
+                'Application web dédiée à l\'engagement citoyen, aux actions locales et au suivi de l\'impact.',
+            link: 'https://movimpact.vercel.app/',
+            tags: ['react', 'symfony', 'mysql', 'docker'],
         },
         {
             titre: "Pep's your fête",
@@ -44,11 +52,11 @@ export const portfolioData = {
             tags: ['php', 'javascript', 'html', 'css'],
         },
         {
-            titre: 'Resto App',
+            titre: 'GreenMarket',
             description:
-                'Application web de vente de plats (pizza, burger, etc.) permettant de gérer commandes et menus de manière efficace, avec une interface utilisateur conviviale.',
-            link: 'https://github.com/VialsShiny/resto_app_react',
-            tags: ['react', 'laravel', 'javascript'],
-        },
+                'Marché responsable dédié aux produits durables, locaux et écologiques. Consommez mieux, soutenez l’économie locale et protégez la planète.',
+            link: 'https://green-market-v1.vercel.app/',
+            tags: ['react', 'symfony', 'mysql', 'nginx', 'docker'],
+        }
     ],
 };
